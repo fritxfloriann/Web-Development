@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">MyPortfolio.</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle">Theme</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">Hello World.</p>
+
+            <h1>
+                I'm a <span>Begineer Developer.</span>
+            </h1>
+
+            <p class="hero-description">
+                I code Python, websites, and I'm currently working on a visual novel.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore my work
+            </a>
+        </section>
+
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <p>
+                I'm a programmer passionate about technology,
+                game development and building projects.
+            </p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <h3>Unit Converter</h3>
+                    <p>This projects converts units and measurements with Python.</p>
+                    <span>Python · Tkinter</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>Main Calculator</h3>
+                    <p>A calculator program inspired from the Apple calculator made in Python.</p>
+                    <span>Python · Tkinter</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>PC Parts Price Calculator</h3>
+                    <p>A helpful program that calculates the prices of your PC Build.</p>
+                    <span>Python</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Want to ask any question? Contact me.</h2>
+            <p>Have a project idea? I'd love to hear about it.</p>
+
+            <a href="fritz.nolram.me@gmail.com" class="btn">
+                Email Me
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> MyPortfolio. Built with HTML, CSS & JS.</p>
+    </footer>
+
+</body>
+</html>
