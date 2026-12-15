@@ -1,5 +1,5 @@
 # Web Development
-This repository is about web development. Learning the basics and then shipping websites.
+This repository is about web development. It documents my code from each folder, and it spans from local projects to a live website coming soon.
 
 The repository includes the following programming languages:
 
