@@ -1,7 +1,7 @@
 # Web Development
-This repository is about web development. It documents my code in each folder, and it spans from local projects to a live website coming soon.
+This repository is about web development. It documents my code in each folder, from local projects to a live website coming soon.
 
-Each folder is labeled by programming language, projects, and active websites.
+Programming language, projects, and active websites label each folder.
 
 The repository includes the following programming languages:
 
